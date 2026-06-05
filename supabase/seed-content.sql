@@ -1,0 +1,21 @@
+-- Optional dev seed (replace CLIENT_UUID)
+
+-- insert into public.blog_posts (client_id, title, target_keyword, word_count, content, status)
+-- values (
+--   'CLIENT_UUID',
+--   'Complete Guide to Dental Implants in London',
+--   'dental implants london',
+--   1247,
+--   E'# Dental Implants in London\n\nDental implants are a lasting solution...\n\n## What to expect\n\nYour consultation will cover options and timelines.',
+--   'draft'
+-- );
+
+-- insert into public.gbp_posts (client_id, content, keyword, post_type, status, scheduled_at)
+-- values (
+--   'CLIENT_UUID',
+--   'New patient offer this month — book a free consultation for implant assessments. Limited appointments available in our Barnet clinic.',
+--   'dental implants barnet',
+--   'treatment',
+--   'pending',
+--   now() + interval '2 days'
+-- );

@@ -1,0 +1,34 @@
+-- Optional dev seed (replace CLIENT_UUID with your auth.users id)
+
+-- insert into public.rankings (
+--   client_id, date, keywords_ranking, in_top_10, in_top_3, rankings_json, analysis
+-- ) values (
+--   'CLIENT_UUID',
+--   current_date,
+--   8,
+--   4,
+--   2,
+--   '{
+--     "dental implants london": 4,
+--     "cosmetic dentist barnet": 12,
+--     "emergency dentist": {"position": 8, "url": "https://example.com/emergency"},
+--     "teeth whitening": 22
+--   }'::jsonb,
+--   'Strong week for implant terms — London moved into the top 5. Barnet cosmetic held steady; whitening still outside top 20 but trending up over the month.'
+-- );
+
+-- insert into public.rankings (
+--   client_id, date, keywords_ranking, in_top_10, in_top_3, rankings_json
+-- ) values (
+--   'CLIENT_UUID',
+--   current_date - 7,
+--   6,
+--   3,
+--   1,
+--   '{"dental implants london": 7, "cosmetic dentist barnet": 14, "emergency dentist": 11, "teeth whitening": 28}'::jsonb
+-- );
+
+-- insert into public.rankings (client_id, date, keywords_ranking, in_top_10, in_top_3, rankings_json)
+-- values
+--   ('CLIENT_UUID', current_date - 14, 5, 2, 1, '{"dental implants london": 9, "cosmetic dentist barnet": 15, "emergency dentist": 14, "teeth whitening": 30}'::jsonb),
+--   ('CLIENT_UUID', current_date - 21, 4, 2, 0, '{"dental implants london": 12, "cosmetic dentist barnet": 18, "emergency dentist": 16}'::jsonb);
